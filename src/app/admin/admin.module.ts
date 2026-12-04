@@ -10,6 +10,8 @@ import { CategoriaService } from './inventario/services/categoria.service';
 
 import { TableModule } from 'primeng/table';
 import { InventarioModule } from './inventario/inventario.module';
+import { ProductoComponent } from './inventario/components/producto/producto.component';
+import { ProductoService } from './inventario/services/producto.service';
 
 @NgModule({
   declarations: [
@@ -25,7 +27,8 @@ import { InventarioModule } from './inventario/inventario.module';
     InventarioModule
   ],
   providers: [
-    CategoriaService
+    CategoriaService,
+    ProductoService
   ]
 })
 export class AdminModule { }
