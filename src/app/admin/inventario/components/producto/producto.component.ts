@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 import { Component, inject } from '@angular/core';
 import { ProductoService } from '../../services/producto.service';
+=======
+import { Component } from '@angular/core';
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
 
 @Component({
   selector: 'app-producto',
@@ -8,6 +12,7 @@ import { ProductoService } from '../../services/producto.service';
 })
 export class ProductoComponent {
 
+<<<<<<< HEAD
   private productoService= inject(ProductoService)
 
   categorias: any = [
@@ -47,4 +52,6 @@ export class ProductoComponent {
 
   }
 
+=======
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
 }

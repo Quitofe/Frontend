@@ -1,4 +1,5 @@
 /* You can add global styles to this file, and also import other style files */
+<<<<<<< HEAD
 
 @import "assets/layout/styles/layout/layout.scss";
 
@@ -11,3 +12,8 @@
 :root {
 	--gutter: 1rem; /* for PrimeFlex grid system */
 }
+=======
+@import "../node_modules/primeng/resources/primeng.min.css";
+@import "../node_modules/primeflex/primeflex.scss";
+@import "../node_modules/primeicons/primeicons.css";
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a

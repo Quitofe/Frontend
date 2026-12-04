@@ -24,7 +24,11 @@ export class AppLayoutComponent implements OnDestroy {
 
     constructor(public layoutService: LayoutService, public renderer: Renderer2, public router: Router, @Inject(DOCUMENT) private document: Document) {
         this.overlayMenuOpenSubscription = this.layoutService.overlayOpen$.subscribe(() => {
+<<<<<<< HEAD
             {if (!this.menuOutsideClickListener) 
+=======
+            if (!this.menuOutsideClickListener) 
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
                 this.menuOutsideClickListener = this.renderer.listen('document', 'click', event => {
                     const isOutsideClicked = !(this.appSidebar.el.nativeElement.isSameNode(event.target) || this.appSidebar.el.nativeElement.contains(event.target) 
                         || this.appTopbar.menuButton.nativeElement.isSameNode(event.target) || this.appTopbar.menuButton.nativeElement.contains(event.target));
@@ -91,7 +95,11 @@ export class AppLayoutComponent implements OnDestroy {
             this.document.body.classList.remove('blocked-scroll');
         }
         else {
+<<<<<<< HEAD
             this.document.body.className = this.document.body.className.replace(new RegExp('(^|\\b)' +
+=======
+            this.document.body.className = document.body.className.replace(new RegExp('(^|\\b)' +
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
                 'blocked-scroll'.split(' ').join('|') + '(\\b|$)', 'gi'), ' ');
         }
     }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { Component, inject, OnInit } from '@angular/core';
 import { CategoriaService } from '../../services/categoria.service';
 import { FormGroup, FormControl } from '@angular/forms';
@@ -9,10 +10,14 @@ interface Categoria {
   nombre: string;
   detalle: string
 }
+=======
+import { Component } from '@angular/core';
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
 
 @Component({
   selector: 'app-categoria',
   templateUrl: './categoria.component.html',
+<<<<<<< HEAD
   styleUrl: './categoria.component.css',
 })
 export class CategoriaComponent implements OnInit {
@@ -117,5 +122,10 @@ export class CategoriaComponent implements OnInit {
     Swal.fire({ title, text, icon});
 
   }
+=======
+  styleUrl: './categoria.component.css'
+})
+export class CategoriaComponent {
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
 
 }

@@ -23,7 +23,11 @@ export class LoginComponent {
     this.authService.loginConNest(this.loginForm.value).subscribe(
       (res)=>{
         console.log(res)
+<<<<<<< HEAD
         this.router.navigate(["/admin"])
+=======
+        this.router.navigate(["admin"])
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
       },
       (error)=>{
         console.log(error)

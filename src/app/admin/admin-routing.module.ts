@@ -4,7 +4,10 @@ import { PerfilComponent } from './components/perfil/perfil.component';
 import { CategoriaComponent } from './inventario/components/categoria/categoria.component';
 import { LayoutComponent } from './layout/layout.component';
 import { AppLayoutComponent } from './layout/app.layout.component';
+<<<<<<< HEAD
 import { ProductoComponent } from './inventario/components/producto/producto.component';
+=======
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
 
 const routes: Routes = [
   {
@@ -18,10 +21,13 @@ const routes: Routes = [
       {
       path:"categoria",
       component:CategoriaComponent
+<<<<<<< HEAD
       },
       {
       path:"producto",
       component:ProductoComponent
+=======
+>>>>>>> 30c29a2d4f1a8b3676342eeda51f26acba6b654a
       }
     ]
   },
